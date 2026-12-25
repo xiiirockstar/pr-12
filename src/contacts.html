@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Школа «Горизонт» — Контакты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="img/logo.svg" alt="Логотип школы" class="logo">
+        <span>Школа «Горизонт»</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="courses.html">Учебные курсы</a>
+        <a href="contacts.html" class="active">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Контакты</h1>
+      <p>Свяжитесь с приёмной комиссией или задайте вопрос по расписанию и зачислению.</p>
+    </section>
+
+    <section class="contacts-layout">
+      <div class="panel">
+        <h2>Как нас найти</h2>
+        <ul class="contact-list">
+          <li><strong>Адрес:</strong> ул. Ленина, 42, оф. 301</li>
+          <li><strong>Телефон:</strong> +7 (495) 000-12-34</li>
+          <li><strong>E-mail:</strong> info@horizont-school.example</li>
+          <li><strong>Часы работы:</strong> Пн–Сб, 09:00–20:00</li>
+        </ul>
+      </div>
+
+      <form class="panel contact-form" action="#" method="post">
+        <h2>Форма обратной связи</h2>
+        <label for="name">Имя</label>
+        <input id="name" name="name" type="text" placeholder="Введите ваше имя" required>
+
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" required>
+
+        <label for="course">Интересующий курс</label>
+        <select id="course" name="course">
+          <option value="web">Веб-разработка и алгоритмы</option>
+          <option value="math">Прикладная математика</option>
+          <option value="design">Цифровой дизайн и вёрстка</option>
+        </select>
+
+        <label for="message">Сообщение</label>
+        <textarea id="message" name="message" rows="4" placeholder="Ваш вопрос или комментарий" required></textarea>
+
+        <button type="submit" class="btn">Отправить заявку</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Школа «Горизонт». Разработка: Демаков Даниил.</p>
+    </div>
+  </footer>
+</body>
+</html>
