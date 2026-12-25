@@ -18,7 +18,7 @@ body {
 }
 
 .site-header {
-  background: #0f172a;
+  background: #1a294b;
   color: #ffffff;
   padding: 14px 0;
 }
@@ -59,7 +59,7 @@ body {
 
 .nav a.active,
 .nav a:hover {
-  background: #2563eb;
+  background: #203ee6;
   color: #ffffff;
 }
 
@@ -83,7 +83,7 @@ body {
 
 .btn {
   display: inline-block;
-  background: #2563eb;
+  background: #295bc9;
   color: #ffffff;
   text-decoration: none;
   padding: 10px 18px;
@@ -192,7 +192,7 @@ body {
 }
 
 .site-footer {
-  background: #0f172a;
+  background: #08062b;
   color: #cbd5e1;
   padding: 18px 0;
   text-align: center;
